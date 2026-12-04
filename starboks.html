@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#f8f7f2">
+	<title>Starboks Coffee | A brighter daily ritual</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<style>
+		:root {
+			--coffee-green: #176247;
+			--coffee-ink: #202a24;
+			--coffee-paper: #f8f7f2;
+		}
+
+		body {
+			color: var(--coffee-ink);
+			background: var(--coffee-paper);
+		}
+
+		.text-coffee-green {
+			color: var(--coffee-green) !important;
+		}
+
+		.bg-coffee-green {
+			background-color: var(--coffee-green);
+		}
+
+		.hero {
+			min-height: 64vh;
+			isolation: isolate;
+		}
+
+		.hero-image,
+		.hero-shade {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+		}
+
+		.hero-image {
+			z-index: -2;
+			object-fit: cover;
+		}
+
+		.hero-shade {
+			z-index: -1;
+			background: rgba(15, 31, 24, 0.48);
+		}
+
+		.hero-copy {
+			max-width: 42rem;
+		}
+
+		.drink-image {
+			height: 15rem;
+			object-fit: cover;
+		}
+
+		.btn-coffee {
+			--bs-btn-color: #fff;
+			--bs-btn-bg: var(--coffee-green);
+			--bs-btn-border-color: var(--coffee-green);
+			--bs-btn-hover-color: #fff;
+			--bs-btn-hover-bg: #104c36;
+			--bs-btn-hover-border-color: #104c36;
+			--bs-btn-active-bg: #104c36;
+			--bs-btn-active-border-color: #104c36;
+		}
+
+		.story-image {
+			min-height: 20rem;
+			object-fit: cover;
+		}
+
+		@media (max-width: 575.98px) {
+			.hero {
+				min-height: 72vh;
+			}
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<nav class="navbar navbar-expand-lg bg-white py-3" aria-label="Main navigation">
+			<div class="container">
+				<a class="navbar-brand fw-bold fs-3 text-coffee-green" href="#home" aria-label="Starboks home">starboks<span class="text-dark">.</span></a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="siteNav">
+					<ul class="navbar-nav mx-auto gap-lg-3">
+						<li class="nav-item"><a class="nav-link fw-semibold" href="#menu">Menu</a></li>
+						<li class="nav-item"><a class="nav-link fw-semibold" href="#our-coffee">Our coffee</a></li>
+						<li class="nav-item"><a class="nav-link fw-semibold" href="#visit">Visit</a></li>
+					</ul>
+					<a class="btn btn-coffee rounded-pill px-4" href="#menu">Explore the menu</a>
+				</div>
+			</div>
+		</nav>
+		<div class="bg-coffee-green text-white text-center py-2 small">
+			A good cup can turn an ordinary day around.
+		</div>
+	</header>
+
+	<main>
+		<section class="hero position-relative d-flex align-items-center text-white" id="home" aria-labelledby="hero-title">
+			<img class="hero-image" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=2000&q=85" alt="A freshly made coffee served in a ceramic cup">
+			<div class="hero-shade" aria-hidden="true"></div>
+			<div class="container py-5">
+				<div class="hero-copy">
+					<p class="text-uppercase fw-bold small mb-3">Coffee for your kind of day</p>
+					<h1 class="display-2 fw-bold mb-3" id="hero-title">Make room for good.</h1>
+					<p class="fs-5 mb-4">Thoughtful coffee, familiar favorites, and a little moment that belongs to you.</p>
+					<a class="btn btn-light btn-lg rounded-pill px-4 fw-semibold" href="#menu">See what's brewing</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-5" id="menu" aria-labelledby="menu-title">
+			<div class="container py-lg-4">
+				<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+					<div>
+						<p class="text-uppercase fw-bold small text-coffee-green mb-2">A few house favorites</p>
+						<h2 class="display-6 fw-bold mb-0" id="menu-title">Meet your next regular.</h2>
+					</div>
+					<p class="mb-0 text-secondary">Made to order. Best enjoyed your way.</p>
+				</div>
+
+				<div class="row row-cols-1 row-cols-md-3 g-4">
+					<div class="col">
+						<article class="card h-100 border-0 shadow-sm">
+							<img class="card-img-top drink-image" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced coffee topped with a swirl of cream" loading="lazy">
+							<div class="card-body p-4">
+								<p class="small text-uppercase fw-bold text-coffee-green mb-2">Cool & bright</p>
+								<h3 class="h4 fw-bold">Citrus Cold Brew</h3>
+								<p class="card-text text-secondary mb-0">Slow-steeped coffee with a lively orange lift and a clean finish.</p>
+							</div>
+						</article>
+					</div>
+					<div class="col">
+						<article class="card h-100 border-0 shadow-sm">
+							<img class="card-img-top drink-image" src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85" alt="A smooth espresso drink with creamy milk" loading="lazy">
+							<div class="card-body p-4">
+								<p class="small text-uppercase fw-bold text-coffee-green mb-2">Soft & smooth</p>
+								<h3 class="h4 fw-bold">Honey Oat Latte</h3>
+								<p class="card-text text-secondary mb-0">Espresso and oat milk, finished with a touch of golden honey.</p>
+							</div>
+						</article>
+					</div>
+					<div class="col">
+						<article class="card h-100 border-0 shadow-sm">
+							<img class="card-img-top drink-image" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85" alt="Freshly poured coffee ready to enjoy" loading="lazy">
+							<div class="card-body p-4">
+								<p class="small text-uppercase fw-bold text-coffee-green mb-2">Rich & cozy</p>
+								<h3 class="h4 fw-bold">Cocoa Cloud Mocha</h3>
+								<p class="card-text text-secondary mb-0">Deep chocolate, espresso, and a soft cap of whipped cream.</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-5 bg-white" id="our-coffee" aria-labelledby="coffee-title">
+			<div class="container py-lg-4">
+				<div class="row align-items-center g-4 g-lg-5">
+					<div class="col-lg-6">
+						<img class="img-fluid rounded-3 w-100 story-image" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85" alt="Coffee beans being prepared for a fresh brew" loading="lazy">
+					</div>
+					<div class="col-lg-6">
+						<p class="text-uppercase fw-bold small text-coffee-green mb-2">Good coffee, good company</p>
+						<h2 class="display-6 fw-bold mb-3" id="coffee-title">A little care goes a long way.</h2>
+						<p class="fs-5 text-secondary">We start with responsibly sourced beans, roast for balance, and make every drink with care. No big occasion needed.</p>
+						<a class="btn btn-outline-success rounded-pill px-4 mt-2" href="#visit">Find your next coffee break</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-5" id="visit" aria-labelledby="visit-title">
+			<div class="container text-center py-lg-4">
+				<p class="text-uppercase fw-bold small text-coffee-green mb-2">Your table is waiting</p>
+				<h2 class="display-6 fw-bold mb-3" id="visit-title">Take the long way to coffee.</h2>
+				<p class="text-secondary fs-5 mb-4">Drop by, slow down, and make this one yours.</p>
+				<a class="btn btn-coffee btn-lg rounded-pill px-4" href="#home">Back to the top</a>
+			</div>
+		</section>
+	</main>
+
+	<footer class="bg-dark text-white py-4">
+		<div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+			<a class="text-white text-decoration-none fw-bold fs-5" href="#home">starboks.</a>
+			<p class="small text-white-50 mb-0">A brighter daily ritual. © 2026 Starboks Coffee</p>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
